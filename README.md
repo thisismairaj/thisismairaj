@@ -16,11 +16,11 @@
 📕 &nbsp;**My Latest Writings**
 
 <!-- BLOG-POST-LIST:START -->
+- [How an AI agent actually works](https://medium.com/@immairaj/how-an-ai-agent-actually-works-24222a2fdd34?source=rss-b4e64356cecd------2)
+- [What happens between your prompt and the first token](https://medium.com/@immairaj/what-happens-between-your-prompt-and-the-first-token-7ff1526cbf0c?source=rss-b4e64356cecd------2)
+- [A data lakehouse, explained for backend engineers](https://medium.com/@immairaj/a-data-lakehouse-explained-for-backend-engineers-bebc744de1ca?source=rss-b4e64356cecd------2)
 - [How the Claude Code prompt cache works, and why my long breaks cost the most](https://medium.com/@immairaj/how-the-claude-code-prompt-cache-works-and-why-my-long-breaks-cost-the-most-6e121a8af0f7?source=rss-b4e64356cecd------2)
 - [How money actually moves in a bank-plus-crypto app](https://medium.com/@immairaj/how-money-actually-moves-in-a-bank-plus-crypto-app-a78076a8db5c?source=rss-b4e64356cecd------2)
-- [Your lake is slow per table, not per row](https://medium.com/@immairaj/your-lake-is-slow-per-table-not-per-row-9a46bc353004?source=rss-b4e64356cecd------2)
-- [Explaining a data platform decision to people who don’t write SQL](https://medium.com/@immairaj/explaining-a-data-platform-decision-to-people-who-dont-write-sql-0622c3d92fe2?source=rss-b4e64356cecd------2)
-- [Register Iceberg tables in a Postgres catalog for faster Trino queries](https://medium.com/@immairaj/register-iceberg-tables-in-a-postgres-catalog-for-faster-trino-queries-9bf6fa02aff8?source=rss-b4e64356cecd------2)
 <!-- BLOG-POST-LIST:END -->
 
 <br />
