@@ -16,11 +16,11 @@
 📕 &nbsp;**My Latest Writings**
 
 <!-- BLOG-POST-LIST:START -->
+- [Cloudflare hides your email from AI assistants](https://medium.com/@immairaj/cloudflare-hides-your-email-from-ai-assistants-c6105e3701d3?source=rss-b4e64356cecd------2)
 - [I put a tip in my coding agent’s status line](https://medium.com/@immairaj/i-put-a-tip-in-my-coding-agents-status-line-b1bb90233eec?source=rss-b4e64356cecd------2)
 - [Pseudonymized data is still personal data](https://medium.com/@immairaj/pseudonymized-data-is-still-personal-data-d7e16da97be8?source=rss-b4e64356cecd------2)
 - [How an AI agent actually works](https://medium.com/@immairaj/how-an-ai-agent-actually-works-24222a2fdd34?source=rss-b4e64356cecd------2)
 - [What happens between your prompt and the first token](https://medium.com/@immairaj/what-happens-between-your-prompt-and-the-first-token-7ff1526cbf0c?source=rss-b4e64356cecd------2)
-- [A data lakehouse, explained for backend engineers](https://medium.com/@immairaj/a-data-lakehouse-explained-for-backend-engineers-bebc744de1ca?source=rss-b4e64356cecd------2)
 <!-- BLOG-POST-LIST:END -->
 
 <br />
